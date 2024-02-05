@@ -10,4 +10,4 @@ quicksort - Colton
 heapsort
 
 TO DO:
--
+-make main program menu loop
